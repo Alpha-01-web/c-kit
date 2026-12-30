@@ -1,0 +1,14 @@
+@import "tailwindcss";
+body{font-family:Manrope,system-ui,sans-serif;color:#e8f1ff;min-height:100vh;background:radial-gradient(60rem 40rem at 80% -10%,#1d4ed866,transparent),radial-gradient(40rem 30rem at -10% 60%,#0891b233,transparent),#071433}
+@layer components{
+h1{font-size:clamp(2rem,5vw,3.25rem);font-weight:800;line-height:1.1;letter-spacing:-.03em}
+h2{font-size:1.5rem;font-weight:800;margin:3rem 0 1rem}
+.card{background:#ffffff0f;border:1px solid #ffffff1f;border-radius:1.25rem;padding:1.5rem;backdrop-filter:blur(14px)}
+a.card{display:block;transition:transform .2s,border-color .2s}a.card:hover{transform:translateY(-3px);border-color:#38bdf8}
+.btn{display:inline-block;background:linear-gradient(120deg,#2563eb,#0891b2);border-radius:999px;padding:.7rem 1.4rem;font-weight:600;cursor:pointer}
+.btn:disabled{opacity:.4;cursor:not-allowed}
+.input{display:block;width:100%;margin-top:.35rem;padding:.65rem .8rem;border-radius:.7rem;background:#0b1d47;border:1px solid #ffffff2b}
+:focus-visible{outline:2px solid #38bdf8;outline-offset:2px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+@media print{body{background:#fff}.card{border:0;backdrop-filter:none}}
