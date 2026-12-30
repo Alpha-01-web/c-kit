@@ -1,6 +1,6 @@
 // Edit these values when you have a real domain and email, then rebuild.
 export const site = {
-  url: 'https://c-kit.example.com',
+  url: 'https://c-kit.pages.dev',
   owner: 'C-Kit Team',
   email: 'hello@c-kit.example.com',
   emailIsPlaceholder: true, // set to false once the email works
